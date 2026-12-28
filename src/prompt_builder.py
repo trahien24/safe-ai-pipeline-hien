@@ -52,3 +52,4 @@ def build_prompt(
         "version": version,
         "prompt_text": prompt_text,
     }
+
